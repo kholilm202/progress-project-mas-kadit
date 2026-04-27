@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fakultas Teknik UNIMMA | Excellence in Engineering</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;700;800&display=swap');
+
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            scroll-behavior: smooth;
+        }
+
+        .white-card {
+            background: #ffffff;
+            border: 1px solid #f1f5f9;
+            transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .white-card:hover {
+            transform: translateY(-12px);
+            box-shadow: 0 30px 60px -12px rgba(0, 0, 0, 0.08);
+            border-color: #D4AF37;
+        }
+
+        .gold-gradient {
+            background: linear-gradient(135deg, #D4AF37 0%, #B8860B 100%);
+        }
+    </style>
+</head>
+
+<body class="bg-white text-slate-900 antialiased">
+
+    <div
+        class="hidden md:flex bg-slate-50 text-slate-500 text-[10px] px-8 py-3 justify-between items-center border-b border-slate-200 tracking-[0.15em] font-bold uppercase">
+        <div class="flex gap-6">
+            <span class="flex items-center gap-2">
+                <span class="w-2 h-2 rounded-full bg-[#D4AF37] animate-pulse"></span>
+                Magelang, Indonesia
+            </span>
+            <span class="hover:text-slate-800 transition-colors cursor-pointer tracking-normal">✉ ft@unimma.ac.id</span>
+        </div>
+        <div class="flex gap-6">
+            <a href="#" class="hover:text-[#D4AF37] transition-all">MOCA UNIMMA</a>
+            <a href="#" class="hover:text-[#D4AF37] transition-all">SISTER</a>
+            <a href="#" class="hover:text-[#D4AF37] transition-all text-[#D4AF37]">E-Journal</a>
+        </div>
+    </div>
+
+    <nav class="sticky top-0 z-50 bg-[#0f172a]/95 backdrop-blur-md border-b border-slate-800">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="flex items-center gap-4 group">
+                <div
+                    class="w-12 h-12 bg-white rounded-2xl p-2 shadow-xl group-hover:scale-105 transition-transform duration-500">
+                    <img src="unimma.jpg" class="object-contain w-full h-full" alt="Logo UNIMMA">
+                </div>
+                <div>
+                    <h1 class="text-xl font-extrabold text-white leading-none tracking-tight">
+                        FT <span class="text-[#D4AF37]">UNIMMA</span>
+                    </h1>
+                    <p class="text-[9px] text-slate-400 font-bold uppercase tracking-[0.3em] mt-1">Faculty of
+                        Engineering</p>
+                </div>
+            </div>
+
+            <ul class="hidden lg:flex gap-10 text-[10px] font-bold uppercase tracking-widest items-center">
+                <li
+                    class="text-[#D4AF37] relative after:content-[''] after:absolute after:-bottom-1 after:left-0 after:w-full after:h-0.5 after:bg-[#D4AF37] cursor-pointer">
+                    Beranda</li>
+
+                <li class="relative group py-2 cursor-pointer text-slate-300 hover:text-white transition-colors">
+                    <span class="flex items-center gap-1">Tentang Kami <svg
+                            class="w-3 h-3 opacity-50 group-hover:rotate-180 transition-transform" fill="none"
+                            stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="4" d="M19 9l-7 7-7-7">
+                            </path>
+                        </svg></span>
+                    <ul
+                        class="absolute top-full left-0 mt-2 w-60 bg-[#1e293b] rounded-xl shadow-2xl border border-slate-700 opacity-0 invisible group-hover:opacity-100 group-hover:visible translate-y-2 group-hover:translate-y-0 transition-all duration-300 overflow-hidden">
+                        <li class="px-6 py-3 hover:bg-[#D4AF37] hover:text-white transition-colors normal-case text-sm">
+                            Visi & Misi</li>
+                        <li class="px-6 py-3 hover:bg-[#D4AF37] hover:text-white transition-colors normal-case text-sm">
+                            Struktur Organisasi</li>
+                        <li class="px-6 py-3 hover:bg-[#D4AF37] hover:text-white transition-colors normal-case text-sm">
+                            Dosen Pengajar</li>
+                    </ul>
+                </li>
+
+                <li class="text-slate-300 hover:text-white cursor-pointer transition-colors">Akademik</li>
+
+                <button
+                    class="gold-gradient text-white px-8 py-3 rounded-xl text-[10px] font-black hover:shadow-[0_10px_25px_-5px_rgba(212,175,55,0.5)] active:scale-95 transition-all">
+                    DAFTAR PMB
+                </button>
+            </ul>
+        </div>
+    </nav>
+
+    <header class="relative bg-white pt-20 pb-32 overflow-hidden">
+        <div class="max-w-7xl mx-auto px-6 grid lg:grid-cols-2 gap-16 items-center">
+            <div class="relative z-10">
+                <div
+                    class="inline-flex items-center gap-2 bg-slate-50 border border-slate-200 px-4 py-2 rounded-full mb-8">
+                    <span class="flex h-2 w-2 rounded-full bg-[#D4AF37]"></span>
+                    <span class="text-[10px] font-black text-slate-600 uppercase tracking-widest">Global Competence
+                        2026</span>
+                </div>
+                <h1 class="text-6xl lg:text-8xl font-black text-slate-900 leading-[0.9] mb-8 tracking-tighter">
+                    INVENT THE <br> <span class="text-[#D4AF37]">FUTURE.</span>
+                </h1>
+                <p class="text-slate-500 text-lg mb-12 max-w-lg leading-relaxed">
+                    Mencetak <span class="font-bold text-slate-900">Insinyur Masa Depan</span> yang inovatif dan adaptif
+                    terhadap transformasi digital dengan nilai-nilai keislaman.
+                </p>
+                <div class="flex flex-wrap gap-4 font-black">
+                    <button
+                        class="bg-[#0f172a] text-white px-10 py-5 rounded-2xl text-[11px] uppercase tracking-widest hover:bg-[#D4AF37] transition-all shadow-xl">Eksplorasi
+                        Kurikulum</button>
+                    <button
+                        class="border-2 border-slate-200 text-slate-900 px-10 py-5 rounded-2xl text-[11px] uppercase tracking-widest hover:bg-slate-50 transition-all">Virtual
+                        Tour</button>
+                </div>
+            </div>
+
+            <div class="relative group">
+                <div
+                    class="absolute -inset-4 bg-[#D4AF37]/10 rounded-[3rem] blur-3xl group-hover:bg-[#D4AF37]/20 transition-all duration-700">
+                </div>
+                <div class="relative rounded-[2.5rem] overflow-hidden shadow-2xl border-8 border-white">
+                    <img src="dosen.jpg" alt="Engineering Lab"
+                        class="w-full h-[500px] object-cover scale-105 group-hover:scale-100 transition-transform duration-1000">
+                    <div class="absolute inset-0 bg-gradient-to-t from-[#0f172a]/80 to-transparent"></div>
+                    <div class="absolute bottom-10 left-10 text-white">
+                        <p class="text-sm font-bold text-[#D4AF37] uppercase tracking-widest mb-2">Unggul & Islami</p>
+                        <h3 class="text-3xl font-black tracking-tight italic">#SmartEngineering</h3>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section class="py-32 bg-slate-50 relative">
+        <div class="max-w-7xl mx-auto px-6 relative z-10">
+            <div class="text-center max-w-2xl mx-auto mb-20">
+                <h2 class="text-4xl font-black text-slate-900 tracking-tighter uppercase mb-4">Program <span
+                        class="text-[#D4AF37]">Studi</span></h2>
+                <p class="text-slate-500">Kurikulum yang dirancang khusus untuk memenuhi kebutuhan industri global dan
+                    pengembangan teknologi terapan.</p>
+                <div class="w-20 h-1.5 bg-[#D4AF37] mx-auto mt-6 rounded-full"></div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <a href="https://informatika.teknik.unimma.ac.id/" target="_blank" rel="noopener noreferrer" class="white-card p-10 rounded-[2.5rem] group">
+                    <div
+                        class="w-16 h-16 bg-slate-50 rounded-2xl flex items-center justify-center mb-8 group-hover:bg-[#D4AF37] transition-all duration-500 group-hover:rotate-[10deg]">
+                        <img src="informatika.jpg" class="w-8 h-8 group-hover:invert transition-all">
+                    </div>
+                    <h3 class="text-xl font-black text-slate-900 mb-3 tracking-tighter uppercase">Informatika</h3>
+                    <p class="text-slate-500 text-sm mb-8 leading-relaxed">Software Engineering, AI, & Big Data
+                        Analytics.</p>
+                    <span
+                        class="text-[#D4AF37] font-black text-[10px] tracking-widest flex items-center gap-2 group-hover:gap-4 transition-all uppercase">
+                        Detail Program <span>→</span>
+                    </span>
+                </a>
+
+                <a href="https://industri.teknik.unimma.ac.id/" target="_blank" rel="noopener noreferrer"  class="white-card p-10 rounded-[2.5rem] group">
+                    <div
+                        class="w-16 h-16 bg-slate-50 rounded-2xl flex items-center justify-center mb-8 group-hover:bg-[#D4AF37] transition-all duration-500 group-hover:rotate-[10deg]">
+                        <img src="industri.jpg" class="w-8 h-8 group-hover:invert transition-all">
+                    </div>
+                    <h3 class="text-xl font-black text-slate-900 mb-3 tracking-tighter uppercase">Industri</h3>
+                    <p class="text-slate-500 text-sm mb-8 leading-relaxed">Sistem Manufaktur, Logistik, & Supply Chain.
+                    </p>
+                    <span
+                        class="text-[#D4AF37] font-black text-[10px] tracking-widest flex items-center gap-2 group-hover:gap-4 transition-all uppercase">
+                        Detail Program <span>→</span>
+                    </span>
+                </href=>
+
+                <a href="https://mesin.teknik.unimma.ac.id/" target="_blank" rel="noopener noreferrer" class="white-card p-10 rounded-[2.5rem] group">
+                    <div
+                        class="w-16 h-16 bg-slate-50 rounded-2xl flex items-center justify-center mb-8 group-hover:bg-[#D4AF37] transition-all duration-500 group-hover:rotate-[10deg]">
+                        <img src="mesin.jpg" class="w-8 h-8 group-hover:invert transition-all">
+                    </div>
+                    <h3 class="text-xl font-black text-slate-900 mb-3 tracking-tighter uppercase">Mesin</h3>
+                    <p class="text-slate-500 text-sm mb-8 leading-relaxed">Energi Terbarukan, Material, & Perancangan
+                        Mesin.</p>
+                    <span
+                        class="text-[#D4AF37] font-black text-[10px] tracking-widest flex items-center gap-2 group-hover:gap-4 transition-all uppercase">
+                        Detail Program <span>→</span>
+                    </span>
+                </a>
+
+                <a href="https://oto.teknik.unimma.ac.id/" target="_blank" rel="noopener noreferrer" class="white-card p-10 rounded-[2.5rem] group">
+                    <div
+                        class="w-16 h-16 bg-slate-50 rounded-2xl flex items-center justify-center mb-8 group-hover:bg-[#D4AF37] transition-all duration-500 group-hover:rotate-[10deg]">
+                        <img src="otomotif.jpg" class="w-8 h-8 group-hover:invert transition-all">
+                    </div>
+                    <h3 class="text-xl font-black text-slate-900 mb-3 tracking-tighter uppercase">Otomotif</h3>
+                    <p class="text-slate-500 text-sm mb-8 leading-relaxed">Teknologi Kendaraan Listrik & Manajemen
+                        Bengkel.</p>
+                    <span
+                        class="text-[#D4AF37] font-black text-[10px] tracking-widest flex items-center gap-2 group-hover:gap-4 transition-all uppercase">
+                        Detail Program <span>→</span>
+                    </span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-32 bg-white">
+        <div class="max-w-7xl mx-auto px-6">
+
+            <div class="flex justify-between items-end mb-16">
+                <div>
+                    <h2 class="text-4xl font-black text-slate-900 tracking-tighter uppercase mb-2">Latest <span
+                            class="text-[#D4AF37]">News</span></h2>
+                    <div class="h-1.5 w-20 bg-[#D4AF37] rounded-full"></div>
+                </div>
+                <a href="#"
+                    class="hidden md:block bg-sky-500 hover:bg-sky-600 text-white px-8 py-3 rounded-xl font-bold text-xs uppercase tracking-widest transition-all shadow-lg shadow-sky-200">
+                    Read More
+                </a>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+                <div
+                    class="group border border-slate-100 p-8 rounded-3xl hover:bg-slate-50 transition-all duration-300 flex flex-col hover:border-[#D4AF37]/30">
+                    <a href="#"
+                        class="text-lg font-extrabold text-sky-700 hover:text-sky-900 leading-snug mb-4 group-hover:underline decoration-[#D4AF37] decoration-2 underline-offset-4">
+                        Dosen Fakultas Teknik UNIMMA Raih Hibah Penelitian dan Pengabdian Masyarakat BIMA 2026
+                    </a>
+                    <p
+                        class="text-[10px] text-[#D4AF37] font-black uppercase tracking-widest mb-4 flex items-center gap-2">
+                        <span class="w-1.5 h-1.5 bg-[#D4AF37] rounded-full"></span>
+                        Apr 13, 2026 | news
+                    </p>
+                    <p class="text-slate-500 text-sm leading-relaxed mb-8">
+                        MAGELANG – Fakultas Teknik Universitas Muhammadiyah Magelang (UNIMMA) kembali mengukuhkan
+                        eksistensinya dalam dunia riset...
+                    </p>
+                    <a href="#"
+                        class="mt-auto text-[10px] font-black uppercase tracking-tighter text-slate-400 group-hover:text-[#D4AF37] transition-colors italic">read
+                        more</a>
+                </div>
+
+                <div
+                    class="group border border-slate-100 p-8 rounded-3xl hover:bg-slate-50 transition-all duration-300 flex flex-col hover:border-[#D4AF37]/30">
+                    <a href="#"
+                        class="text-lg font-extrabold text-sky-700 hover:text-sky-900 leading-snug mb-4 group-hover:underline decoration-[#D4AF37] decoration-2 underline-offset-4">
+                        Fakultas Teknik UST Yogyakarta Lakukan Kunjungan Akademik ke Fakultas Teknik UNIMMA
+                    </a>
+                    <p
+                        class="text-[10px] text-[#D4AF37] font-black uppercase tracking-widest mb-4 flex items-center gap-2">
+                        <span class="w-1.5 h-1.5 bg-[#D4AF37] rounded-full"></span>
+                        Dec 12, 2025 | news
+                    </p>
+                    <p class="text-slate-500 text-sm leading-relaxed mb-8">
+                        Magelang, 12 Desember 2025 — Fakultas Teknik Universitas Sarjanawiyata Tamansiswa (UST)
+                        Yogyakarta melakukan kunjungan...
+                    </p>
+                    <a href="#"
+                        class="mt-auto text-[10px] font-black uppercase tracking-tighter text-slate-400 group-hover:text-[#D4AF37] transition-colors italic">read
+                        more</a>
+                </div>
+
+                <div
+                    class="group border border-slate-100 p-8 rounded-3xl hover:bg-slate-50 transition-all duration-300 flex flex-col hover:border-[#D4AF37]/30">
+                    <a href="#"
+                        class="text-lg font-extrabold text-sky-700 hover:text-sky-900 leading-snug mb-4 group-hover:underline decoration-[#D4AF37] decoration-2 underline-offset-4">
+                        Mahasiswa Teknologi Informasi D3 Unimma Mulai Perkuliahan Perdana Mata Kuliah Technology Trend
+                    </a>
+                    <p
+                        class="text-[10px] text-[#D4AF37] font-black uppercase tracking-widest mb-4 flex items-center gap-2">
+                        <span class="w-1.5 h-1.5 bg-[#D4AF37] rounded-full"></span>
+                        Sep 19, 2025 | news
+                    </p>
+                    <p class="text-slate-500 text-sm leading-relaxed mb-8">
+                        Magelang – Program Studi Teknologi Informasi (TI) D3 Universitas Muhammadiyah Magelang (Unimma)
+                        memulai perkuliahan...
+                    </p>
+                    <a href="#"
+                        class="mt-auto text-[10px] font-black uppercase tracking-tighter text-slate-400 group-hover:text-[#D4AF37] transition-colors italic">read
+                        more</a>
+                </div>
+
+                <div
+                    class="group border border-slate-100 p-8 rounded-3xl hover:bg-slate-50 transition-all duration-300 flex flex-col hover:border-[#D4AF37]/30">
+                    <a href="#"
+                        class="text-lg font-extrabold text-sky-700 hover:text-sky-900 leading-snug mb-4 group-hover:underline decoration-[#D4AF37] decoration-2 underline-offset-4">
+                        Fakultas Teknik UNIMMA Gelar Fakultair 2025 dengan Tema Engineering The Future
+                    </a>
+                    <p
+                        class="text-[10px] text-[#D4AF37] font-black uppercase tracking-widest mb-4 flex items-center gap-2">
+                        <span class="w-1.5 h-1.5 bg-[#D4AF37] rounded-full"></span>
+                        Sep 15, 2025 | news
+                    </p>
+                    <p class="text-slate-500 text-sm leading-relaxed mb-8">
+                        Magelang – Fakultas Teknik Universitas Muhammadiyah Magelang (UNIMMA) menggelar kegiatan tahunan
+                        Fakultair...
+                    </p>
+                    <a href="#"
+                        class="mt-auto text-[10px] font-black uppercase tracking-tighter text-slate-400 group-hover:text-[#D4AF37] transition-colors italic">read
+                        more</a>
+                </div>
+
+                <div
+                    class="group border border-slate-100 p-8 rounded-3xl hover:bg-slate-50 transition-all duration-300 flex flex-col hover:border-[#D4AF37]/30">
+                    <a href="#"
+                        class="text-lg font-extrabold text-sky-700 hover:text-sky-900 leading-snug mb-4 group-hover:underline decoration-[#D4AF37] decoration-2 underline-offset-4">
+                        NYARIS DROP OUT, MAHASISWA INI JUSTRU LULUS DENGAN SKRIPSI CEMERLANG & INOVASI HKI
+                    </a>
+                    <p
+                        class="text-[10px] text-[#D4AF37] font-black uppercase tracking-widest mb-4 flex items-center gap-2">
+                        <span class="w-1.5 h-1.5 bg-[#D4AF37] rounded-full"></span>
+                        Aug 15, 2025 | news
+                    </p>
+                    <p class="text-slate-500 text-sm leading-relaxed mb-8">
+                        Di semester ke-14, Rahmadika Feri Setiawan, mahasiswa Teknik Informatika (S1) UNIMMA berada di
+                        titik nadir...
+                    </p>
+                    <a href="#"
+                        class="mt-auto text-[10px] font-black uppercase tracking-tighter text-slate-400 group-hover:text-[#D4AF37] transition-colors italic">read
+                        more</a>
+                </div>
+
+                <div
+                    class="group border border-slate-100 p-8 rounded-3xl hover:bg-slate-50 transition-all duration-300 flex flex-col hover:border-[#D4AF37]/30">
+                    <a href="#"
+                        class="text-lg font-extrabold text-sky-700 hover:text-sky-900 leading-snug mb-4 group-hover:underline decoration-[#D4AF37] decoration-2 underline-offset-4">
+                        Satu Semester Lulus Skripsi? Irfan Ahmad Hidayat Membuktikannya!
+                    </a>
+                    <p
+                        class="text-[10px] text-[#D4AF37] font-black uppercase tracking-widest mb-4 flex items-center gap-2">
+                        <span class="w-1.5 h-1.5 bg-[#D4AF37] rounded-full"></span>
+                        Aug 6, 2025 | news
+                    </p>
+                    <p class="text-slate-500 text-sm leading-relaxed mb-8">
+                        Magelang, 6 Agustus 2025 – Menyelesaikan skripsi dalam satu semester seringkali terdengar
+                        mustahil...
+                    </p>
+                    <a href="#"
+                        class="mt-auto text-[10px] font-black uppercase tracking-tighter text-slate-400 group-hover:text-[#D4AF37] transition-colors italic">read
+                        more</a>
+                </div>
+
+            </div>
+
+            <div class="mt-12 md:hidden">
+                <a href="#"
+                    class="block text-center bg-sky-500 text-white px-8 py-4 rounded-xl font-bold text-xs uppercase tracking-widest">
+                    Read More
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-[#0f172a] text-white pt-24 pb-12">
+        <div
+            class="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-4 gap-16 mb-20 border-b border-slate-800 pb-20">
+            <div class="col-span-1 md:col-span-1">
+                <h4 class="text-2xl font-black mb-6">FT <span class="text-[#D4AF37]">UNIMMA</span></h4>
+                <p class="text-slate-400 text-sm leading-relaxed mb-6">Fakultas Teknik Universitas Muhammadiyah Magelang
+                    mencetak lulusan kompeten yang berdaya saing global.</p>
+                <div class="flex gap-4">
+                    <div
+                        class="w-10 h-10 rounded-lg bg-slate-800 flex items-center justify-center hover:bg-[#D4AF37] transition-colors cursor-pointer text-sm font-bold">
+                        IG</div>
+                    <div
+                        class="w-10 h-10 rounded-lg bg-slate-800 flex items-center justify-center hover:bg-[#D4AF37] transition-colors cursor-pointer text-sm font-bold">
+                        YT</div>
+                    <div
+                        class="w-10 h-10 rounded-lg bg-slate-800 flex items-center justify-center hover:bg-[#D4AF37] transition-colors cursor-pointer text-sm font-bold">
+                        FB</div>
+                </div>
+            </div>
+
+            <div>
+                <h5 class="text-xs font-black uppercase tracking-[0.2em] text-[#D4AF37] mb-8">Program Studi</h5>
+                <ul class="text-slate-400 space-y-4 text-sm font-semibold">
+                    <li class="hover:text-white transition-colors cursor-pointer">S1 Teknik Informatika</li>
+                    <li class="hover:text-white transition-colors cursor-pointer">S1 Teknik Industri</li>
+                    <li class="hover:text-white transition-colors cursor-pointer">S1 Teknik Mesin</li>
+                    <li class="hover:text-white transition-colors cursor-pointer">D3 Otomotif</li>
+                </ul>
+            </div>
+
+            <div>
+                <h5 class="text-xs font-black uppercase tracking-[0.2em] text-[#D4AF37] mb-8">Tautan Cepat</h5>
+                <ul class="text-slate-400 space-y-4 text-sm font-semibold">
+                    <li class="hover:text-white transition-colors cursor-pointer">Pendaftaran Mahasiswa Baru</li>
+                    <li class="hover:text-white transition-colors cursor-pointer">Sistem Informasi Akademik</li>
+                    <li class="hover:text-white transition-colors cursor-pointer">Unduhan Dokumen</li>
+                    <li class="hover:text-white transition-colors cursor-pointer">Layanan Mahasiswa</li>
+                </ul>
+            </div>
+
+            <div>
+                <h5 class="text-xs font-black uppercase tracking-[0.2em] text-[#D4AF37] mb-8">Kampus II</h5>
+                <p class="text-slate-400 text-sm leading-relaxed mb-4">
+                    Jl. Mayjend. Bambang Soegeng, Mertoyudan, Magelang, Jawa Tengah 56172
+                </p>
+                <p class="text-slate-400 text-sm">Telp: (0293) 326945</p>
+            </div>
+        </div>
+        <div class="max-w-7xl mx-auto px-6 text-center text-slate-500 text-[10px] font-bold uppercase tracking-widest">
+            © 2026 Fakultas Teknik Universitas Muhammadiyah Magelang. Designed for Tomorrow.
+        </div>
+    </footer>
+
+</body>
+
+</html>
